@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@700&display=swap");
+:root{
+  --bg:#f5f7f6;
+  --card:#ffffff;
+  --text:#1b2320;
+  --muted:#5b6b63;
+  --accent:#2e7d32;
+  --accent-2:#81c784;
+  --border:#e3e8e5;
+}
+*{box-sizing:border-box}
+html{font-size:16px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:system-ui,"Segoe UI","Tahoma",Arial;
+  line-height:1.7;
+}
+a{color:var(--accent);text-decoration:none}
+header{
+  position:sticky;top:0;z-index:10;
+  background:var(--card);
+  border-bottom:1px solid var(--border);
+  box-shadow:0 6px 16px rgba(0,0,0,.06);
+}
+.wrap{max-width:980px;margin:0 auto;padding:14px 16px}
+.search{
+  width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:#fafbfa
+}
+.brand{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.brand h1{margin:0;font-size:1.25rem;color:var(--accent)}
+.brand small{color:var(--muted)}
+nav{display:flex;gap:10px;flex-wrap:wrap;padding:10px 0}
+nav a{
+  padding:8px 12px;border-radius:10px;border:1px solid var(--border);
+  background:#fafbfa;color:var(--text)
+}
+nav a:hover{background:#f0f4f2}
+.menu-toggle{display:none}
+@media(max-width:740px){
+  .menu-toggle{display:inline-block;padding:8px 12px;border-radius:10px;border:1px solid var(--border);background:#f6faf7}
+  nav{display:none}
+  nav.open{display:flex}
+}
+.tips-bar{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:#f6faf7}
+.tips-bar .tip{display:block;color:var(--text)}
+main{padding:20px 16px}
+.grid{
+  display:grid;gap:16px;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:16px;box-shadow:0 8px 20px rgba(0,0,0,.07)
+}
+.card h2{margin:0 0 8px 0;font-size:1.1rem}
+.muted{color:var(--muted)}
+.btn{
+  display:inline-block;margin-top:10px;padding:10px 14px;border-radius:10px;
+  background:var(--accent);color:#fff
+}
+.btn.secondary{background:var(--accent-2);color:#0c2611}
+.section{max-width:980px;margin:0 auto}
+.quran{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px
+}
+.quran h3{margin:4px 0 10px 0}
+.quran-text{font-size:1.15rem;line-height:2.2}
+.collapsible{margin:10px 0}
+.collapsible details{
+  border:1px solid var(--border);border-radius:12px;background:#fff;margin:8px 0
+}
+.collapsible summary{
+  cursor:pointer;padding:10px 14px;font-weight:600;color:var(--text)
+}
+.collapsible .content{padding:0 14px 14px 14px}
+.surah-title{display:flex;align-items:center;justify-content:space-between}
+.surah-title{background:linear-gradient(90deg,#f9f5eb,#fff,#f9f5eb);border:1px solid var(--border);border-radius:12px;padding:10px 14px;font-family:"Noto Naskh Arabic","Tahoma",Arial;font-weight:700;color:#4b3f2a}
+.quran-content{font-size:1.25rem;line-height:2.2;text-align:center;font-family:"Noto Naskh Arabic","Tahoma",Arial;font-weight:700}
+.quran-content .taawudh{margin:8px 0 6px 0;text-align:center;color:#4b5b53}
+.quran-content .bismillah{margin:6px 0 16px 0;text-align:center;font-size:2.2rem;line-height:2;color:#2e7d32;position:relative}
+.quran-content .bismillah::before,.quran-content .bismillah::after{content:"";height:1px;background:linear-gradient(90deg,transparent,#c6e3c9,transparent);position:absolute;top:50%;width:35%}
+.quran-content .bismillah::before{left:0}.quran-content .bismillah::after{right:0}
+.quran-content .ayahs-line{direction:rtl;word-spacing:6px}
+.quran-content .ayah{display:inline;margin:0 10px;padding:0;border:none;background:transparent}
+.quran-content .ayah .num{display:inline;margin:0 6px;vertical-align:super;font-size:.85rem;font-weight:700;color:#7a6a50}
+.quran-content .ayah .text{display:inline}
+.list{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px
+}
+.list li{margin:8px 0}
+.share-box{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;
+  display:flex;flex-direction:column;gap:10px
+}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.action{
+  padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:#fafbfa;color:var(--text)
+}
+footer{
+  border-top:1px solid var(--border);
+  color:var(--muted);
+  margin-top:30px;background:#fff
+}
+footer .wrap{padding:18px 16px}

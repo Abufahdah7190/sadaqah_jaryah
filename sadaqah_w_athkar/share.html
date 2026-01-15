@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صدقة جارية | انشر الأجر</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap brand">
+    <div>
+      <h1>صدقة جارية</h1>
+      <small>انشر الأجر</small>
+    </div>
+    <button class="menu-toggle">القائمة</button>
+  </div>
+  <div class="wrap">
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="quran.html">القرآن الكريم</a>
+      <a href="athkar.html">الأذكار</a>
+      <a href="duas.html">الأدعية</a>
+      <a href="sunan.html">السنن المهجورة</a>
+      <a href="share.html">انشر الأجر</a>
+    </nav>
+  </div>
+</header>
+<main class="section">
+  <div class="share-box">
+    <h3>شارك الموقع</h3>
+    <div class="actions">
+      <a class="action" target="_blank" rel="noopener" id="webShare">مشاركة مباشرة</a>
+      <a class="action" target="_blank" rel="noopener" href="https://wa.me/?text=%D9%85%D9%88%D9%82%D8%B9%20%D8%B5%D8%AF%D9%82%D8%A9%20%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20-%20%20%0A%20%0A%20%0A%20%0A">واتساب</a>
+      <a class="action" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=%D9%85%D9%88%D9%82%D8%B9%20%D8%B5%D8%AF%D9%82%D8%A9%20%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9&url=">تويتر</a>
+      <a class="action" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=">فيسبوك</a>
+      <a class="action" target="_blank" rel="noopener" href="https://t.me/share/url?url=&text=%D9%85%D9%88%D9%82%D8%B9%20%D8%B5%D8%AF%D9%82%D8%A9%20%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9">تلغرام</a>
+      <a class="action" id="copyLink">نسخ الرابط</a>
+    </div>
+    <div id="shareStatus" class="muted"></div>
+    <div class="muted">تذكير: المشاركة تزيد الأجر بإذن الله.</div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>بارك الله فيمن نشر الخير.</div>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll('.actions a[href*="url="]').forEach(a=>{a.href=a.href.replace("url=",`url=${encodeURIComponent(location.href)}`)});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
